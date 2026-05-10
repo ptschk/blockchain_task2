@@ -1,0 +1,14 @@
+/Users/user/лну/блокчейн/BlockchainTask2/bin/Debug/net8.0/BlockchainTask2
+/Users/user/лну/блокчейн/BlockchainTask2/bin/Debug/net8.0/BlockchainTask2.deps.json
+/Users/user/лну/блокчейн/BlockchainTask2/bin/Debug/net8.0/BlockchainTask2.runtimeconfig.json
+/Users/user/лну/блокчейн/BlockchainTask2/bin/Debug/net8.0/BlockchainTask2.dll
+/Users/user/лну/блокчейн/BlockchainTask2/bin/Debug/net8.0/BlockchainTask2.pdb
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/BlockchainTask2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/BlockchainTask2.AssemblyInfoInputs.cache
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/BlockchainTask2.AssemblyInfo.cs
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/BlockchainTask2.csproj.CoreCompileInputs.cache
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/BlockchainTask2.dll
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/refint/BlockchainTask2.dll
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/BlockchainTask2.pdb
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/BlockchainTask2.genruntimeconfig.cache
+/Users/user/лну/блокчейн/BlockchainTask2/obj/Debug/net8.0/ref/BlockchainTask2.dll
